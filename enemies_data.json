@@ -1,0 +1,38 @@
+[
+  {
+    "name": "\u0413\u0440\u0438\u0448\u0430 \u043F\u043E\u0441\u043C\u0435\u0440\u0442\u043D\u044B\u0439",
+    "iconName": "1.png",
+    "baseLife": 100,
+    "lifeModifier": 1,
+    "baseGold": 50,
+    "goldModifier": 1,
+    "spawnChance": 10
+  },
+  {
+    "name": "\u0418\u0432\u0430\u043D \u0431\u0443\u043B\u044B\u0436\u043D\u0438\u043A",
+    "iconName": "2.png",
+    "baseLife": 200,
+    "lifeModifier": 1,
+    "baseGold": 75,
+    "goldModifier": 1,
+    "spawnChance": 10
+  },
+  {
+    "name": "\u041A\u0430\u0442\u044F \u0441\u043B\u0438\u0437\u043A\u0430\u044F",
+    "iconName": "3.png",
+    "baseLife": 300,
+    "lifeModifier": 1,
+    "baseGold": 100,
+    "goldModifier": 1,
+    "spawnChance": 10
+  },
+  {
+    "name": "\u0421\u0442\u0435\u043F\u0430 \u0431\u043B\u0443\u0434\u043D\u044B\u0439",
+    "iconName": "4.png",
+    "baseLife": 450,
+    "lifeModifier": 1,
+    "baseGold": 200,
+    "goldModifier": 1,
+    "spawnChance": 10
+  }
+]
